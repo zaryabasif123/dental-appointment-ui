@@ -11,7 +11,7 @@ import appointmentRoutes from './routes/appointments.js'
 import { errorHandler, notFound } from './middleware/errors.js'
 
 export const app = express()
-
+app.set('trust proxy', 1)
 app.set('trust proxy', 1)
 app.use(helmet())
 app.use(cors({ origin: config.clientOrigin }))
